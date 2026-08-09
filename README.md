@@ -9,6 +9,8 @@ the end of the week.
 
 Play it at <https://dsrid-pistonlabs.github.io/ai-five/>.
 
+Created by Dharshun Sridharan.
+
 ## Inspiration
 
 The daily five-letter deduction format was popularised by Wordle, created by
